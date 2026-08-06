@@ -147,4 +147,4 @@ const skills = {
 
 ---
 
-*Last Updated: December 2026 | Always learning, always building!*
+*Last Updated: December 2076 | Always learning, always building!*
